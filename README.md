@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/anvesha-07/Leetcode-Solutions/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/anvesha-07/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/anvesha-07/Leetcode-Solutions/tree/master/1201-ugly-number-iii) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/anvesha-07/Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Math
@@ -212,4 +213,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/anvesha-07/Leetcode-Solutions/tree/master/0560-subarray-sum-equals-k) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anvesha-07/Leetcode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
